@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
-  "apk_url": "https://github.com/laor25/net-corte/releases/download/v1.1.0/app-release.apk",
-  "notes": "Ahora el enlace de Npcap se puede tocar para abrir el navegador."
+  "version": "1.2.0",
+  "apk_url": "https://github.com/laor25/net-corte/releases/download/v1.2.0/app-release.apk",
+  "notes": "Nuevo ícono de la app y animación de entrada."
 }
