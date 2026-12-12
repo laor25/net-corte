@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
-  "apk_url": "https://github.com/laor25/net-corte/releases/download/v1.2.0/app-release.apk",
-  "notes": "Nuevo ícono de la app y animación de entrada."
+  "version": "1.3.0",
+  "apk_url": "https://github.com/laor25/net-corte/releases/download/v1.3.0/app-release.apk",
+  "notes": "Nuevo: lista negra para bloquear dispositivos de forma permanente."
 }
